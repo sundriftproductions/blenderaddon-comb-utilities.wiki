@@ -1,6 +1,6 @@
 # Introduction
 
-**comb_utilities** is a Windows-only Blender add-on which has hair-related functions for automatically combing hair.
+**Comb Utilities** is a Windows-only Blender add-on which has hair-related functions for automatically combing hair.
 
 ![image](https://user-images.githubusercontent.com/11555816/183302709-6312d7a6-20ab-41df-b826-d3cbcf5077a5.png)
 
