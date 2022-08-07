@@ -2,8 +2,6 @@
 
 **comb_utilities** is a Windows-only Blender add-on which has hair-related functions for automatically combing hair.
 
-Instead of creating hundreds of hair particles and individually trying to comb them down (a long, tedious process given Blender's current hair tools), this add-on can do all of the combing for you, providing if not the final hairstyle, but something close to final.
-
 ![image](https://user-images.githubusercontent.com/11555816/183302709-6312d7a6-20ab-41df-b826-d3cbcf5077a5.png)
 
 Once installed, you can find this add-on in Blender's 3D Viewport's N Panel, under the `Hair` tab.
