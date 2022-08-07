@@ -27,9 +27,5 @@ You will also need to set up several Blender keyboard shortcuts to properly use 
 * `3D View → 3D View (Global)` keyboard shortcut so that `Alt Numpad 4` gets assigned to `rhhc.comb_selected_hair_left`. (This makes it easier for the user to repeatedly comb hair to the right.)
 * `3D View → 3D View (Global)` keyboard shortcut so that `Alt Numpad 6` gets assigned to `rhhc.comb_selected_hair_right`. (This makes it easier for the user to repeatedly comb hair to the right.)
 
-# Example
 
-In this example, we’re going to have the character “sprout” hair from (basically) a specific vertex (kind of the inverse of the male bald spot), then get the hair ready to be combed into a usable haircut. Essentially, we’re going to cover as much of the head as possible at first, and then later we’ll worry about any additional hair systems which should be added.
-In Edit Mode, select the vertex from which all the hair should sprout, and then add it as the only vertex in a new vertex group called “hair_sprout”.
-In Edit Mode, select the vertex from which all the hair should sprout, and then do a 3D Cursor to Selected:
-![image](https://user-images.githubusercontent.com/11555816/183302957-9bbdd12a-05e5-4eb0-ab66-ee5d1c9d0fde.png)
+
