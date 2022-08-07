@@ -9,7 +9,7 @@ In Edit Mode, select the vertex from which all the hair should sprout, and then 
 ![image](https://user-images.githubusercontent.com/11555816/183302957-9bbdd12a-05e5-4eb0-ab66-ee5d1c9d0fde.png)
 
 ## Step 3: Add hair_sprout Particle System
-Now add a particle system with my Create Hair System add-on: 
+Now add a particle system with my [Create Hair System add-on](https://github.com/sundriftproductions/blenderaddon-create-hair-system): 
 
 * Object: body
 * Vertex Group: hair_sprout
